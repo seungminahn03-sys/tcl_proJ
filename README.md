@@ -1,2 +1,8 @@
-# tcl_proJ
-반도체 자동화를 위한 tcl scipting 
+@ 반도체 설계 자동화 프로젝트
+* 반도체 설계에 필요한 기본적인 지식을 학습합니다
+
+## 목차
+1. 0_DOCS
+2. 1_LINUX
+3. _TCL
+4. 3_MAKEFILE
